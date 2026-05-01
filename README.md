@@ -38,7 +38,7 @@ Your `.onion` address is mathematically tied to a key that only you hold.
 ## Install
 
 ```bash
-git clone https://github.com/yourname/onionforge
+git clone https://github.com/LuGeek-nagato/onionforge
 cd onionforge
 pip install -r requirements.txt
 ```
@@ -119,7 +119,7 @@ OnionForge 让你从自己的电脑上，通过 Tor 网络对外提供个人网�
 ## 安装
 
 ```bash
-git clone https://github.com/yourname/onionforge
+git clone https://github.com/LuGeek-nagato/onionforge
 cd onionforge
 pip install -r requirements.txt
 ```
